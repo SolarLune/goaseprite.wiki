@@ -52,7 +52,7 @@ Returns a list of tags the AsepriteFile just left.
 
 - `ImagePath - string`
 
-The path from the JSON file to the associated image file.
+The path from the working directory to the associated image file for the Aseprite file.
 
 - `FrameWidth - int32`
 
