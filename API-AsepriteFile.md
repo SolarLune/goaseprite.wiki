@@ -12,80 +12,80 @@ A small note on the concept of animations: Aseprite merges the concepts of anima
 
 Queues playback of the specified animation (assuming it can be found).
 
-- `GetAnimation(animName string) - *AsepriteAnimation`
+- `GetAnimation(animName string)` - [[AsepriteAnimation|API-AsepriteAnimation]]
 
 Returns a pointer to an AsepriteAnimation of the desired name. If it can't be found, it will return `nil`.
 
-- `GetFrameXY() - int32, int32`
+- `GetFrameXY()` - int32, int32
 
 Returns the current frame's X and Y coordinates on the source sprite sheet for drawing the sprite.
 
-- `IsPlaying(animName string) - bool`
+- `IsPlaying(animName string)` - bool
 
 Returns if the named animation is playing.
 
-- `TouchingTag(tagName string) - bool`
+- `TouchingTag(tagName string)` - bool
 
 Returns if the AsepriteFile's playback is touching a tag (animation) by the specified name.
 
-- `TouchingTags() - []string`
+- `TouchingTags()` - []string
 
 Returns a list of tags the AsepriteFile is touching.
 
-- `HitTag(tagName string) - bool`
+- `HitTag(tagName string)` - bool
 
 Returns if the AsepriteFile's playback just touched a tag by the specified name.
 
-- `HitTags() - []string`
+- `HitTags()` - []string
 
 Returns a list of tags the AsepriteFile just touched.
 
-- `LeftTag(tagName string) - bool`
+- `LeftTag(tagName string)` - bool
 
 Returns if the AsepriteFile's playback just left a tag by the specified name.
 
-- `LeftTags() - []string`
+- `LeftTags()` - []string
 
 Returns a list of tags the AsepriteFile just left.
 
 ### Fields
 
-- `ImagePath - string`
+- `ImagePath` - string
 
 The path from the working directory to the associated image file for the Aseprite file.
 
-- `FrameWidth - int32`
+- `FrameWidth` - int32
 
 The width (in pixels) of each frame of each animation.
 
-- `FrameHeight - int32`
+- `FrameHeight` - int32
 
 The height (in pixels) of each frame of each animation.
 
-- `Frames - []AsepriteFrame`
+- `Frames` - [][[AsepriteFrame|API-AsepriteFrame]]
 
 An array of frames, corresponding to the source Aseprite file.
 
-- `Animations - []AsepriteAnimation`
+- `Animations` - [][[AsepriteAnimation|API-AsepriteAnimation]]
 
 An array of animations from the source Aseprite file.
 
-- `CurrentAnimation - *AsepriteAnimation`
+- `CurrentAnimation` - *[[AsepriteAnimation|API-AsepriteAnimation]]
 
 A pointer to the currently playing animation.
 
-- `CurrentFrame - int32`
+- `CurrentFrame` - int32
 
 The current frame of the currently playing animation.
 
-- `PrevFrame - int32`
+- `PrevFrame` - int32
 
 The previously playing frame.
 
-- `PlaySpeed - int32`
+- `PlaySpeed` - int32
 
 The playback speed factor. Defaults to 1.0 (for 100% / 1x).
 
-- `Playing - bool`
+- `Playing` - bool
 
 If the file is playing back or not. Defaults to true. When set to false, playback stops.
