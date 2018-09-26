@@ -1,4 +1,6 @@
-## AsepriteFile
+## File
+
+Represents the data exported from an Aseprite JSON file.
 
 - `Update(float32 deltaTime)`
 
@@ -10,11 +12,11 @@ A small note on the concept of animations: Aseprite merges the concepts of anima
 
 - `Play(animName string)`
 
-Queues playback of the specified animation (assuming it can be found).
+Queues playback of the specified Animation (assuming it can be found).
 
-- `GetAnimation(animName string)` - [[AsepriteAnimation|API-AsepriteAnimation]]
+- `GetAnimation(animName string)` - [[Animation|API-Animation]]
 
-Returns a pointer to an AsepriteAnimation of the desired name. If it can't be found, it will return `nil`.
+Returns a pointer to an Animation of the desired name. If it can't be found, it will return `nil`.
 
 - `GetFrameXY()` - int32, int32
 
@@ -26,33 +28,33 @@ Returns if the named animation is playing.
 
 - `TouchingTag(tagName string)` - bool
 
-Returns if the AsepriteFile's playback is touching a tag (animation) by the specified name.
+Returns if the File's playback is touching a tag (animation) by the specified name.
 
 - `TouchingTags()` - []string
 
-Returns a list of tags the AsepriteFile is touching.
+Returns a list of tags the File is touching.
 
 - `HitTag(tagName string)` - bool
 
-Returns if the AsepriteFile's playback just touched a tag by the specified name.
+Returns if the File's playback just touched a tag by the specified name.
 
 - `HitTags()` - []string
 
-Returns a list of tags the AsepriteFile just touched.
+Returns a list of tags the File just touched.
 
 - `LeftTag(tagName string)` - bool
 
-Returns if the AsepriteFile's playback just left a tag by the specified name.
+Returns if the File's playback just left a tag by the specified name.
 
 - `LeftTags()` - []string
 
-Returns a list of tags the AsepriteFile just left.
+Returns a list of tags the File just left.
 
 ### Fields
 
 - `ImagePath` - string
 
-The path from the working directory to the associated image file for the Aseprite file.
+The absolute path to the image file for this File.
 
 - `FrameWidth` - int32
 
@@ -62,17 +64,21 @@ The width (in pixels) of each frame of each animation.
 
 The height (in pixels) of each frame of each animation.
 
-- `Frames` - [][[AsepriteFrame|API-AsepriteFrame]]
+- `Frames` - [][[Frame|API-Frame]]
 
 An array of frames, corresponding to the source Aseprite file.
 
-- `Animations` - [][[AsepriteAnimation|API-AsepriteAnimation]]
+- `Animations` - [][[Animation|API-Animation]]
 
 An array of animations from the source Aseprite file.
 
-- `CurrentAnimation` - *[[AsepriteAnimation|API-AsepriteAnimation]]
+- `CurrentAnimation` - *[[Animation|API-Animation]]
 
 A pointer to the currently playing animation.
+
+- `Slices` - []*[[Slices|API-Slice]]
+
+An array of Slices from the source Aseprite file.
 
 - `CurrentFrame` - int32
 
