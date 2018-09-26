@@ -1,11 +1,11 @@
 ## Globals
 
-- `Load(aseJSONFilePath string) - AsepriteFile`
+- `Load(aseJSONFilePath string) - File`
 
-Parses the Aseprite JSON data file path provided and returns an [[AsepriteFile|API-AsepriteFile]].
+Parses the Aseprite JSON data file path provided and returns a [[File|API-File]].
 
 - `const AsepritePlayForward  = "forward"`
 - `const AsepritePlayBackward = "reverse"`
 - `const AsepritePlayPingPong = "pingpong"`
 
-Global constants that correspond to playback modes for [[AsepriteFiles|API-AsepriteFile]].
+Global constants that correspond to playback modes for [[Files|API-File]].
