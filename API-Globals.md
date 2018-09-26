@@ -4,8 +4,8 @@
 
 Parses the Aseprite JSON data file path provided and returns a [[File|API-File]].
 
-- `const AsepritePlayForward  = "forward"`
-- `const AsepritePlayBackward = "reverse"`
-- `const AsepritePlayPingPong = "pingpong"`
+- `const PlayForward  = "forward"`
+- `const PlayBackward = "reverse"`
+- `const PlayPingPong = "pingpong"`
 
 Global constants that correspond to playback modes for [[Files|API-File]].
