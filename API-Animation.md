@@ -1,4 +1,4 @@
-## AsepriteAnimation
+## Animation
 
 - `Name` - string
 
