@@ -1,3 +1,1 @@
-Welcome to the GoAseprite wiki!
-
-Check out the API pages for more information.
+Welcome to the GoAseprite wiki! Please see the [GoDoc](https://godoc.org/github.com/SolarLune/goaseprite) page for more information on how to use GoAseprite.
